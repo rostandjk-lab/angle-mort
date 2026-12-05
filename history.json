@@ -173,5 +173,12 @@
     "title": "Guled Wiliq: The diplomat’s son building a fintech in M-Pesa’s backyard",
     "type": "opportunite",
     "post": "Un entrepreneur lance sa fintech en Afrique de l'Est pour faire tourner le cash sans toucher au dollar. Fini d'être à genoux devant SWIFT et de se faire plumer par le billet vert. Lâchez vos wrappers Stripe bidon. Bâtissez des tuyaux de paiement locaux ce trimestre."
+  },
+  {
+    "date": "2026-12-05T22:41+00:00",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "type": "menace",
+    "post": "DoorDash s'est fait braquer ses données par des piratages automatisés via IA. Pendant que nos startups copient leurs architectures passoires, les bots d'attaque rodent déjà sur nos réseaux. Arrêtez de bricoler. Auditez et blindez la sécurité de vos serveurs ce week-end."
   }
 ]

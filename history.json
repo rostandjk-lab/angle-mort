@@ -236,5 +236,12 @@
     "title": "Bamboo issues second security alert in two months after account breach",
     "type": "menace",
     "post": "Bamboo subit sa 2e alerte de sécurité en 2 mois après un piratage de comptes. Nos fintechs brassent des millions mais se font percer comme des passoires pendant que les founders font la fête. Arrêtez les conneries. Blindez vos API et auditez vos accès ce week-end."
+  },
+  {
+    "date": "2026-12-12T21:47+00:00",
+    "link": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/",
+    "title": "Class54 is building an offline-first edtech app for African students",
+    "type": "opportunite",
+    "post": "Class54 lance une edtech 100% offline-first au Nigeria. Pendant que nos boîtes copient aveuglément des SaaS américains accrocs au cloud et à la 5G, la réalité du terrain vous rattrape. La data coûte cher et le réseau saute. Refondez vos apps en offline-first ce trimestre."
   }
 ]

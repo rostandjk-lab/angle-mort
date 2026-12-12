@@ -229,5 +229,12 @@
     "title": "Getting found on Google is no longer enough for businesses",
     "type": "opportunite",
     "post": "Un resto à Lagos perd ses clients parce que les gens demandent direct à l'IA où bouffer au lieu de chercher sur Google. Le SEO à la papa est mort. Si votre boîte n'est pas dans les données des LLM, vous n'existez pas. Vendez de l'optimisation IA aux PME locales ce trimestre."
+  },
+  {
+    "date": "2026-12-12T08:08+00:00",
+    "link": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/",
+    "title": "Bamboo issues second security alert in two months after account breach",
+    "type": "menace",
+    "post": "Bamboo subit sa 2e alerte de sécurité en 2 mois après un piratage de comptes. Nos fintechs brassent des millions mais se font percer comme des passoires pendant que les founders font la fête. Arrêtez les conneries. Blindez vos API et auditez vos accès ce week-end."
   }
 ]

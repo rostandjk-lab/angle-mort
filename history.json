@@ -250,5 +250,12 @@
     "title": "OpenAI reportedly sees major revenue slowdown",
     "type": "menace",
     "post": "OpenAI a raté la plupart de ses objectifs de revenus en novembre. Et pendant ce temps, nos startupers continuent de bâtir toute leur boîte sur leurs API hors de prix. Si le géant ferme le robinet ou augmente ses tarifs, vous coulez. Switchez sur de l'open source ce trimestre."
+  },
+  {
+    "date": "2026-12-14T06:19+00:00",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "type": "opportunite",
+    "post": "Des chercheurs ont bloqué des IA pirates en mettant du Tetris et Space Invaders sur leur route AWS. Même les IA de la Silicon Valley ont l'attention d'un gamin de 5 ans. Au lieu d'acheter des logiciels de sécu ricains à 10k$, codez des leurres bidon ce week-end."
   }
 ]

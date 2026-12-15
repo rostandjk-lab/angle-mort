@@ -264,5 +264,12 @@
     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
     "type": "menace",
     "post": "Meta a acheté et numérisé des millions de livres physiques dans le secret pour entraîner ses IA. Ils détruisent le savoir papier pour nous revendre des jetons. Arrêtez de leur donner votre contenu gratuitement. Scannez et sécurisez vos données locales ce week-end."
+  },
+  {
+    "date": "2026-12-15T12:34+00:00",
+    "link": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/",
+    "title": "Africa is building data centres faster than it can staff them",
+    "type": "opportunite",
+    "post": "Des milliards arrosent les data centers africains, mais l'industrie manque de bras avant l'échéance de janvier 2027 au Nigeria. Vos 500 SaaS bidon ne rapportent rien alors que les tuyaux sont vides. Lâchez React, formez-vous à l'infra cloud et braquez ces contrats ce trimestre."
   }
 ]

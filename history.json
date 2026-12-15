@@ -257,5 +257,12 @@
     "title": "Researchers derailed AI cyberattacks with video games",
     "type": "opportunite",
     "post": "Des chercheurs ont bloqué des IA pirates en mettant du Tetris et Space Invaders sur leur route AWS. Même les IA de la Silicon Valley ont l'attention d'un gamin de 5 ans. Au lieu d'acheter des logiciels de sécu ricains à 10k$, codez des leurres bidon ce week-end."
+  },
+  {
+    "date": "2026-12-15T00:49+00:00",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "type": "menace",
+    "post": "Meta a acheté et numérisé des millions de livres physiques dans le secret pour entraîner ses IA. Ils détruisent le savoir papier pour nous revendre des jetons. Arrêtez de leur donner votre contenu gratuitement. Scannez et sécurisez vos données locales ce week-end."
   }
 ]

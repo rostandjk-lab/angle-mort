@@ -292,5 +292,12 @@
     "title": "Beyond the fix: Nigeria’s immigration breach leaves unanswered questions",
     "type": "menace",
     "post": "Des millions de données de passeports nigérians piratées et personne ne sait qui s'est servi. Vos identités sont dans la nature pendant que des ministres signent des contrats IT opaques avec des passoires. Arrêtez les bricolages, auditez la sécurité de vos API ce week-end."
+  },
+  {
+    "date": "2026-12-16T23:00+00:00",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "type": "opportunite",
+    "post": "Les bots dépassent désormais les humains sur internet selon Cloudflare. Résultat : vous payez de la data hors de prix pour alimenter du trafic de robots. Arrêtez de faire les pigeons pour leurs scripts. Vendez du filtrage bot et de la vérification locale ce week-end."
   }
 ]

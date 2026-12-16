@@ -271,5 +271,12 @@
     "title": "Africa is building data centres faster than it can staff them",
     "type": "opportunite",
     "post": "Des milliards arrosent les data centers africains, mais l'industrie manque de bras avant l'échéance de janvier 2027 au Nigeria. Vos 500 SaaS bidon ne rapportent rien alors que les tuyaux sont vides. Lâchez React, formez-vous à l'infra cloud et braquez ces contrats ce trimestre."
+  },
+  {
+    "date": "2026-12-16T01:59+00:00",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "type": "menace",
+    "post": "Wikimedia voit ses coûts matériels tripler à 13 millions $ par an, étouffée par le trafic des bots IA. Les géants de la tech vampirisent le savoir gratuit pour nous revendre des jetons. Ne soyez pas les pigeons suivants : bloquez leur scraping sauvage ce week-end."
   }
 ]

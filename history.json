@@ -299,5 +299,12 @@
     "title": "Bots have taken over the internet. The data confirms it",
     "type": "opportunite",
     "post": "Les bots dépassent désormais les humains sur internet selon Cloudflare. Résultat : vous payez de la data hors de prix pour alimenter du trafic de robots. Arrêtez de faire les pigeons pour leurs scripts. Vendez du filtrage bot et de la vérification locale ce week-end."
+  },
+  {
+    "date": "2026-12-17T12:33+00:00",
+    "link": "https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/",
+    "title": "Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises",
+    "type": "menace",
+    "post": "Les telcos ont bouffé 20 milliards de nairas par mois juste en mazout. Traduction : vos factures data vont exploser. Arrêtez de charger des bibliothèques lourdes et des API californiennes pour un formulaire de merde. Codez léger, passez à l'offline-first ce mois-ci."
   }
 ]

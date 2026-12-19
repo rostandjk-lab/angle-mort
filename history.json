@@ -327,5 +327,12 @@
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "type": "opportunite",
     "post": "Anthropic lâche 100 millions de dollars de grants pour tester les découvertes bio de Claude. Pendant que les gars de la Silicon Valley pérorent, chopez ce fric pour bosser avec nos chercheurs locaux. Lâchez vos wrappers bidon, soumettez vos projets bio ce mois-ci."
+  },
+  {
+    "date": "2026-12-19T19:43+00:00",
+    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "type": "menace",
+    "post": "50 To de données évaporées parce que leur hébergeur cloud a juste disparu sans laisser d'adresse. Vous confiez l'avenir de votre boîte à des serveurs étrangers et vous dormez tranquilles ? Arrêtez la naïveté. Rapatriez vos sauvegardes en local et en dur d'ici ce dimanche."
   }
 ]

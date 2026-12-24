@@ -369,5 +369,12 @@
     "title": "South African AI startup takes its accounting tool to Canada",
     "type": "opportunite",
     "post": "Une startup sudafricaine d'IA comptable débarque sur le marché canadien. Pendant que vous bricolez des wrappers ChatGPT génériques pour draguer des incubateurs, eux attaquent des niches ultra-spécifiques à l'export. Ciblez un métier chiant et blindé de règles ce trimestre."
+  },
+  {
+    "date": "2026-12-24T21:13+00:00",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "type": "menace",
+    "post": "Cloudflare signale un bond de 3 000 % des urgences de cyberattaques en décembre grâce aux outils d'IA. Pendant que la mif dort sur ses deux oreilles avec des clés API en clair, des bots automatisés braquent les serveurs. Auditez votre code et vos accès ce week-end."
   }
 ]

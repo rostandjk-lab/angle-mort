@@ -383,5 +383,12 @@
     "title": "AI is giving people an extreme case of future shock",
     "type": "opportunite",
     "post": "Une IA a planifié seule une conférence de 1 600 personnes pendant que son utilisateur était pépère à la plage. Pendant ce temps, la mif passe ses journées à remplir des tableurs à la main. Réveillez-vous : vendez des agents d'automatisation d'événements aux PME dès ce week-end."
+  },
+  {
+    "date": "2026-12-26T12:34+00:00",
+    "link": "https://techcabal.com/2026/12/26/inside-nigerias-data-centres/",
+    "title": "The rooms where Nigeria’s digital economy lives",
+    "type": "menace",
+    "post": "47,9 milliards de paiements électroniques au Nigeria l'an dernier, et les régulateurs flippent devant les data centers de Lagos. On veut rapatrier nos données sans avoir les tuyaux pour tenir le choc. Construisez des infras locales béton d'ici trois mois."
   }
 ]

@@ -432,5 +432,12 @@
     "title": "Your fintech account could automatically repay your bank loan in 2027",
     "type": "menace",
     "post": "La banque centrale du Nigéria veut forcer les néobanques à prélever vos comptes pour rembourser des crédits bancaires. Les banques à papa se foirent et sous-traitent la saisie à vos apps. Ne restez pas les bras croisés : blindez vos wallets et montez du DeFi local ce mois-ci."
+  },
+  {
+    "date": "2027-01-01T14:41+00:00",
+    "link": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+    "title": "CBN gives banks till September 2027 to move transaction data home",
+    "type": "opportunite",
+    "post": "La Banque Centrale du Nigeria force les banques à rapatrier leurs données de paiement au pays d'ici septembre 2027. Stocker l'argent de la mif sur des clouds étrangers, c'est bientôt fini. Arrêtez de sucer AWS. Montez vos infras et data centers locaux dès ce trimestre."
   }
 ]

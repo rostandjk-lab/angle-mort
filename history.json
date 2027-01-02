@@ -439,5 +439,12 @@
     "title": "CBN gives banks till September 2027 to move transaction data home",
     "type": "opportunite",
     "post": "La Banque Centrale du Nigeria force les banques à rapatrier leurs données de paiement au pays d'ici septembre 2027. Stocker l'argent de la mif sur des clouds étrangers, c'est bientôt fini. Arrêtez de sucer AWS. Montez vos infras et data centers locaux dès ce trimestre."
+  },
+  {
+    "date": "2027-01-02T13:10+00:00",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "type": "menace",
+    "post": "Anthropic a balancé « par erreur » les titres de vos chats Claude et votre géolocalisation à une boîte tierce pendant plus de 2 ans. Vos secrets et vos idées fuités en douce. Arrêtez d'être de la chair à API. Chiffrez vos prompts et déployez vos modèles locaux dès ce week-end."
   }
 ]
